@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9a6b126d10d7c14d8259f1c22f9dc49, type: 3}
+  m_Name: Diyalog Act3
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  sentences:
+  - "Evet %isim% art\u0131k 2 y\u0131ld\u0131zl\u0131 bir ses mimar\u0131 aday\u0131
+    olarak \xE7\xF6mez de\u011Filsin. O y\xFCzden ger\xE7ek i\u015Fler almaya \u015Fehre
+    geldik."
+  - "Tan\u0131\u015Ft\u0131ray\u0131m buran\u0131n en \xFCnl\xFC tiyatrosunun sahibi
+    Enver Bey."
+  - "Memnum oldum %isim%. Siz ses mimarlar\u0131na i\u015Fim d\xFC\u015Ft\xFC. \u0130nsanlar
+    tiyatromdan \u015Fikayet\xE7iler."
+  - "Sesten dolay\u0131 geceleri uyuyamad\u0131klar\u0131n\u0131 s\xF6yl\xFCyorlar.
+    Ses tiyatronun d\u0131\u015F\u0131na \xE7ok \xE7\u0131k\u0131yor diyorlar."
+  - "Gel bakal\u0131m ger\xE7ekten de sesler d\u0131\u015Far\u0131ya \xE7ok mu s\u0131z\u0131yormu\u015F."
+  - "Tiyatrodan gelen ses duvardan \xE7\u0131k\u0131p yan binalardaki insanlar\u0131
+    rahats\u0131z ediyor.  Bak mutluluk\xF6l\xE7erde insanlar\u0131n mutlulu\u011Funu
+    g\xF6rebiliyoruz."
+  - "       mutsuz olduklar\u0131n\u0131         ise mutlu olduklar\u0131n\u0131
+    ifade ediyor. \u015Euan ibre        g\xF6steriyor. Bizim hedefimiz ibrenin        
+    taraf\u0131nda olmas\u0131. "
+  - "\u015Euan duvarlar\u0131n i\xE7ini g\xF6r\xFCyoruz. Malzemelerimiz haz\u0131r
+    ama do\u011Fru s\u0131ray\u0131 bulmal\u0131y\u0131z ki ses yal\u0131t\u0131m\u0131
+    en verimli \u015Fekilde i\u015Flesin. Malzemelere t\u0131klayarak dene bakal\u0131m."
+  - "Burada da i\u015Fimiz bitti ve sen 1 y\u0131ld\u0131z daha kazanmay\u0131 hakettin."
+  - "Burada da i\u015Fimiz bitti ve sen 1 y\u0131ld\u0131z daha kazanmay\u0131 hakettin."

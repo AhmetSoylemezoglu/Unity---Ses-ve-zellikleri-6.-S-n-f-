@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9a6b126d10d7c14d8259f1c22f9dc49, type: 3}
+  m_Name: Diyalog Pass1-2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  sentences:
+  - "Evet %isim% bak y\u0131ld\u0131z kazanmak bu kadar kolay."
+  - "\u015Eimdi akademimizde bir tane daha konuda senden yard\u0131m isteyece\u011Fim."
+  - "Ama ondan \xF6nce her ses mimar\u0131n\u0131n ihtiyac\u0131 olan g\xF6zl\xFC\u011F\xFCm\xFCz\xFC
+    takal\u0131m."
+  - "Art\u0131k ses dalgalar\u0131n\u0131 g\xF6r\xFCyor olman laz\u0131m."
+  - "Ses kaynaklar\u0131 b\xF6yle dalgalar \xFCretirler, biz ses mimarlar\u0131n\u0131n
+    da g\xF6rmek i\xE7in b\xF6yle g\xF6zl\xFCklere ihtiyac\u0131 vard\u0131r. "
+  - "\u015Eimdiki g\xF6revinde olduk\xE7a \xF6nemli oldu\u011Fundan bunu unutma"

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9a6b126d10d7c14d8259f1c22f9dc49, type: 3}
+  m_Name: Diyalog Assessment
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  sentences:
+  - "Evet %isim% art\u0131k 6 y\u0131ld\u0131za sahip oldu\u011Fun i\xE7in ses mimar\u0131
+    olmanla aranda sadece son 1 test kald\u0131."
+  - "T\xFCm sorular\u0131 do\u011Fru yapt\u0131n %isim% art\u0131k seni bir ses mimar\u0131
+    olarak g\xF6rmekten gurur duyuyorum."

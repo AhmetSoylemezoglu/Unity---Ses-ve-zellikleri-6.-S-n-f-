@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9a6b126d10d7c14d8259f1c22f9dc49, type: 3}
+  m_Name: Diyalog Act2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  sentences:
+  - "Gel seni akademide biraz gezdireyim. \u015Eu \u0131\u015F\u0131\u011F\u0131
+    yanan oda bizim ses kay\u0131t odam\u0131z."
+  - "Evet buras\u0131 gurur duydu\u011Fumuz ideal bir ses kay\u0131t odas\u0131d\u0131r.
+    G\xF6rd\xFC\u011F\xFCn \xFCzere bir tane \xF6\u011Frencimiz kay\u0131t al\u0131yor."
+  - "Arkaplan\u0131 fark etmi\u015Fsindir, yurtd\u0131\u015F\u0131ndan \xE7ok pahal\u0131ya
+    ald\u0131\u011F\u0131m\u0131z bir malzemeden olu\u015Fuyor bu odan\u0131n duvarlar\u0131."
+  - "Bu kadar pahal\u0131 bir malzemeden yapmam\u0131z\u0131n bir nedeni var. Hayal
+    et ki biz bir basketbol topunu duvara at\u0131yoruz. "
+  - "Ama duvar yerine b\xF6yle bir mindere atarsak ne olur ?"
+  - "Ses dalgalar\u0131 da b\xF6yledir farkl\u0131 maddelerde farkl\u0131 \u015Fekilde
+    d\xF6nerler. O y\xFCzden duruma g\xF6re \xF6zel malzemelere ihtiyac\u0131m\u0131z
+    olabiliyor."
+  - " Sesin duvara \xE7arp\u0131p geri d\xF6nmesine ise yank\u0131 diyoruz. Biz de
+    ses kay\u0131t odalar\u0131nda yank\u0131n\u0131n zay\u0131f olmas\u0131n\u0131
+    istiyoruz. Gel bunlar\u0131 defterine yaz ki unutmayas\u0131n."
+  - "\u015Eimdi de senden bir yard\u0131m isteyece\u011Fim."
+  - "Akademimizde yeni bir kay\u0131t st\xFCdyosu kuruyoruz."
+  - "Ancak bir s\u0131k\u0131nt\u0131 var. Ses kayd\u0131nda sorun ya\u015F\u0131yorlarm\u0131\u015F."
+  - "Yeni kay\u0131t odas\u0131na ho\u015F geldin %isim%. Ald\u0131\u011F\u0131m
+    baz\u0131 duyumlara g\xF6re bu odada ses kayd\u0131 al\u0131n\u0131rken bir s\u0131k\u0131nt\u0131
+    ya\u015Fan\u0131yormu\u015F"
+  - "      Tu\u015Funa bas\u0131p bir ses denemesi yapal\u0131m."
+  - "Sesin bu kadar yank\u0131lanmas\u0131 ses kayd\u0131n\u0131 k\xF6t\xFC etkiliyor,
+    biz bunu istemiyoruz sana az \xF6nce g\xF6sterdi\u011Fim st\xFCdyo gibi olmas\u0131
+    laz\u0131m. "
+  - "Duvarlar\u0131n malzemelerini sol taraftaki malzemelerle kaplay\u0131p ses testi\nyapabilirsin.
+    Hepsini denedikten sonra defterine yaz."
+  - "Hepsi do\u011Fru %isim% art\u0131k bir y\u0131ld\u0131z daha hakettin."
+  - "Hepsi do\u011Fru %isim% art\u0131k bir y\u0131ld\u0131z daha hakettin."

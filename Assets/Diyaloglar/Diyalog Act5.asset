@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9a6b126d10d7c14d8259f1c22f9dc49, type: 3}
+  m_Name: Diyalog Act5
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  sentences:
+  - "Art\u0131k 4 y\u0131ld\u0131zl\u0131 bir \xF6\u011Frencisin. Neredeyse uzmans\u0131n
+    demek bu."
+  - "Art\u0131k \u015Fehirden \xE7\u0131k\u0131p daha \xF6zel bir yere gitme vakti
+    geldi."
+  - "UZAYA G\u0130D\u0130YORUZ!!"
+  - "T\xFCrkiye Uzay \u0130stasyonuna ho\u015F geldin %isim%. "
+  - "Bak \u015Fu astronot ba\u015Fka bir uzay ayg\u0131t\u0131n\u0131 d\xFCzeltiyor."
+  - "OLAMAZ!! BAK METEOR PAR\xC7ALARI YAKLA\u015EIYOR. ONU UYARMAMIZ LAZIM."
+  - "Hemen             tu\u015Funa bas\u0131p ona seslenelim.  "
+  - "Bak gazlarda molek\xFCl yo\u011Funlu\u011Fu az oldu\u011Fundan ses yava\u015F
+    ilerliyordu."
+  - "Uzaydaysa hi\xE7 molek\xFCl olmad\u0131\u011F\u0131ndan sesimiz yava\u015F de\u011Fil
+    direk hi\xE7 iletilmiyor."
+  - "O zaman molek\xFCl yo\u011Funlu\u011Fa ra\u011Fmen giden radyo dalgalar\u0131n\u0131
+    kullanmam\u0131z la\u0131zm"
+  - "Sa\u011Fdan telsizi a\xE7mal\u0131y\u0131z hemen."
+  - "%isim% senin sayende astronotumuzu kurtarabildik. Ba\u015Far\u0131lan ger\xE7ekten
+    takdire \u015Fayan."
+  - "Bu cesur yard\u0131mlar\u0131n i\xE7in diplomana bir y\u0131ld\u0131z daha koymak
+    benim i\xE7in bir onurdur."
+  - .
+  - "Ba\u015Far\u0131lan ger\xE7ekten takdire \u015Fayan. gel seni uzay istasyonundaki
+    yapay \u015Fim\u015Fek odas\u0131na g\xF6t\xFCreyim."

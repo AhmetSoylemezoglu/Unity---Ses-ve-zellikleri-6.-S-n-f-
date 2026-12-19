@@ -1,0 +1,1389 @@
+fileFormatVersion: 2
+guid: c5f05fa99be0bc64bbd28426829dd6a1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -41345053484367222
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_0"
+  - first:
+      213: 2243879698356147880
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_1"
+  - first:
+      213: 7205035391911255364
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_2"
+  - first:
+      213: 4592055637288951351
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_3"
+  - first:
+      213: 4187190864307279019
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_4"
+  - first:
+      213: -3530136432510196466
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_5"
+  - first:
+      213: 1668203686803268734
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_6"
+  - first:
+      213: 620487088575652864
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_7"
+  - first:
+      213: -5791011710431011596
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_8"
+  - first:
+      213: 8830457878605160469
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_9"
+  - first:
+      213: -2670571588779069705
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_10"
+  - first:
+      213: 1574732562204667131
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_11"
+  - first:
+      213: -2082369282381426423
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_12"
+  - first:
+      213: 1850029710065101158
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_13"
+  - first:
+      213: -8990588610886269778
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_14"
+  - first:
+      213: 6161799126082930299
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_15"
+  - first:
+      213: 5642971680702446033
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_16"
+  - first:
+      213: -437503000977262823
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_17"
+  - first:
+      213: 8578320256225132723
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_18"
+  - first:
+      213: 3835429716256460315
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_19"
+  - first:
+      213: -5648573696445263241
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_20"
+  - first:
+      213: -3772738056381134355
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_21"
+  - first:
+      213: -7281383470110690789
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_22"
+  - first:
+      213: -6555346603357351480
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_23"
+  - first:
+      213: -4132316027160350320
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_24"
+  - first:
+      213: -6167124562563239722
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_25"
+  - first:
+      213: -827199050448319159
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_26"
+  - first:
+      213: 5258323020232804920
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_27"
+  - first:
+      213: -8771102816731148302
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_28"
+  - first:
+      213: 5002704694213042163
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_29"
+  - first:
+      213: 3407680838359623404
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_30"
+  - first:
+      213: -2229079828083660650
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_31"
+  - first:
+      213: 5955943085919913891
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_32"
+  - first:
+      213: 6102727189525711258
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_33"
+  - first:
+      213: 8166802234779893698
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_34"
+  - first:
+      213: -3386761637315718911
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_35"
+  - first:
+      213: 2766077739006989196
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_36"
+  - first:
+      213: -6925894027082067344
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_37"
+  - first:
+      213: 6191042644626453730
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_38"
+  - first:
+      213: -7249024494547415426
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_39"
+  - first:
+      213: -7183654601299606278
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_40"
+  - first:
+      213: -873570100083354776
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_41"
+  - first:
+      213: -6131775966731393429
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_42"
+  - first:
+      213: -3493531923995788552
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_43"
+  - first:
+      213: -2524820520164926158
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_44"
+  - first:
+      213: -4826295323220166588
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_45"
+  - first:
+      213: -9193476961993637729
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_46"
+  - first:
+      213: 4987546646656234207
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_47"
+  - first:
+      213: -4536765936065521413
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_48"
+  - first:
+      213: 1705972945771761852
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_49"
+  - first:
+      213: 2241950503475831012
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_50"
+  - first:
+      213: -6363094988197562177
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_51"
+  - first:
+      213: 7149245578417643865
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_52"
+  - first:
+      213: 5271212353193613018
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_53"
+  - first:
+      213: -3896904310227747994
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_54"
+  - first:
+      213: -6599603788065875896
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_55"
+  - first:
+      213: -6966036337383183120
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_56"
+  - first:
+      213: -2729775258592557109
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_57"
+  - first:
+      213: -6471896364556931450
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_58"
+  - first:
+      213: 9202580550017654212
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_59"
+  - first:
+      213: 8470782760952628108
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_60"
+  - first:
+      213: -1668451719781476650
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_61"
+  - first:
+      213: -4354462835673353015
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_62"
+  - first:
+      213: -6341433576336509934
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_63"
+  - first:
+      213: 5156177465446312935
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_64"
+  - first:
+      213: -1166744365809142429
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_65"
+  - first:
+      213: 1199752208319165809
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_66"
+  - first:
+      213: 8431763831974834030
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_67"
+  - first:
+      213: -8844174703556289048
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_68"
+  - first:
+      213: -5758222471346144590
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_69"
+  - first:
+      213: -1189169366674375318
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_70"
+  - first:
+      213: 2099938338958476346
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_71"
+  - first:
+      213: -4085321661532467078
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_72"
+  - first:
+      213: 5095472608141778781
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_73"
+  - first:
+      213: -3306563628236377654
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_74"
+  - first:
+      213: -8163587253151755740
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_75"
+  - first:
+      213: -7947195571930093126
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_76"
+  - first:
+      213: 8723465059343811791
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_77"
+  - first:
+      213: -6633745947370672025
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_78"
+  - first:
+      213: -4310091609821348483
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_79"
+  - first:
+      213: -5978523292299203440
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_80"
+  - first:
+      213: 952685640197723925
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_81"
+  - first:
+      213: 568088251719814153
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_82"
+  - first:
+      213: -2321731909377178435
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_83"
+  - first:
+      213: -7684203118373093234
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_84"
+  - first:
+      213: 1314040487253656278
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_85"
+  - first:
+      213: -3072850155482097057
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_86"
+  - first:
+      213: -1804945476846887809
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_87"
+  - first:
+      213: -8495043328088284423
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_88"
+  - first:
+      213: 6946119574853959327
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_89"
+  - first:
+      213: -2922394163273348049
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_90"
+  - first:
+      213: 5199618335710089244
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_91"
+  - first:
+      213: -6407330864340257279
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_92"
+  - first:
+      213: 5507477179144786987
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_93"
+  - first:
+      213: 309824251313088755
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_94"
+  - first:
+      213: -1454528777033217922
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_95"
+  - first:
+      213: 4739844891142852116
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_96"
+  - first:
+      213: -4976514636375321923
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_97"
+  - first:
+      213: 4515943169656893363
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_98"
+  - first:
+      213: 3902623317025266228
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_99"
+  - first:
+      213: 6054934165786686443
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_100"
+  - first:
+      213: 2334845323484022440
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_101"
+  - first:
+      213: 6825323873345637087
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_102"
+  - first:
+      213: 4686238334929639207
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_103"
+  - first:
+      213: 6681641038141890560
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_104"
+  - first:
+      213: -1630606064138587297
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_105"
+  - first:
+      213: -3199471785164281409
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_106"
+  - first:
+      213: 6229046694043449553
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_107"
+  - first:
+      213: -6430522519383749657
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_108"
+  - first:
+      213: 1319658608501255110
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_109"
+  - first:
+      213: -1558584868913287386
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_110"
+  - first:
+      213: 4326551101836182501
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_111"
+  - first:
+      213: -9012089597608774703
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_112"
+  - first:
+      213: -5266240626774588586
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_113"
+  - first:
+      213: -5062951245828999720
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_114"
+  - first:
+      213: -6523846031028885326
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_115"
+  - first:
+      213: -6353635749494955417
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_116"
+  - first:
+      213: 8275016166075743670
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_117"
+  - first:
+      213: 2407771583794514668
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_118"
+  - first:
+      213: 6384614192612928726
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_119"
+  - first:
+      213: 2039716628530420684
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_120"
+  - first:
+      213: -6138388452986427789
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_121"
+  - first:
+      213: 2584321903229989245
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_122"
+  - first:
+      213: -8205283097374456479
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_123"
+  - first:
+      213: -6351804679192477519
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_124"
+  - first:
+      213: -301769173338791506
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_125"
+  - first:
+      213: -2002217551726130721
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_126"
+  - first:
+      213: -5458387049467491610
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_127"
+  - first:
+      213: 2056209181097843629
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_128"
+  - first:
+      213: -4340296329819663122
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_129"
+  - first:
+      213: 8324951205856448616
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_130"
+  - first:
+      213: -6700738719811903266
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_131"
+  - first:
+      213: 7199517472535965092
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_132"
+  - first:
+      213: 4159520613207457401
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_133"
+  - first:
+      213: -2486124494871956976
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_134"
+  - first:
+      213: 5318264073419925180
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_135"
+  - first:
+      213: -6803242311307808264
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_136"
+  - first:
+      213: 2742562967808407282
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_137"
+  - first:
+      213: 1695707200274858766
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_138"
+  - first:
+      213: -2423645271190932409
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_139"
+  - first:
+      213: -3125993160210077398
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_140"
+  - first:
+      213: -4538332688306519614
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_141"
+  - first:
+      213: -1328889978377499474
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_142"
+  - first:
+      213: -7555166529918066795
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_143"
+  - first:
+      213: -1336116852919723293
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_144"
+  - first:
+      213: 6124869085266190977
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_145"
+  - first:
+      213: -2362377516911194646
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_146"
+  - first:
+      213: -2878921506357887237
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_147"
+  - first:
+      213: 6055051615600198667
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_148"
+  - first:
+      213: 1651559773503773216
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_149"
+  - first:
+      213: 8104469294931958077
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_150"
+  - first:
+      213: 5993111946270358537
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_151"
+  - first:
+      213: 6625691557208678634
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_152"
+  - first:
+      213: -1180755622273807543
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_153"
+  - first:
+      213: 5828139491974114579
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_154"
+  - first:
+      213: 3644948369146017276
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_155"
+  - first:
+      213: 3085360948217862948
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_156"
+  - first:
+      213: -2587634329680455586
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_157"
+  - first:
+      213: -7412352383998767681
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_158"
+  - first:
+      213: 5790405601524211010
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_159"
+  - first:
+      213: 4079767643291199642
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_160"
+  - first:
+      213: -4258483680554299819
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_161"
+  - first:
+      213: 1980022411503659809
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_162"
+  - first:
+      213: -4398276631888519432
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_163"
+  - first:
+      213: 5754575024151433326
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_164"
+  - first:
+      213: -3536374513544850536
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_165"
+  - first:
+      213: 687412680049280786
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_166"
+  - first:
+      213: 4716134812601930339
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_167"
+  - first:
+      213: -2974516461877842916
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_168"
+  - first:
+      213: 4155856861910262145
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_169"
+  - first:
+      213: 5651034511973554920
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_170"
+  - first:
+      213: -7923887491832798246
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_171"
+  - first:
+      213: -2543286459178956507
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_172"
+  - first:
+      213: 3348385346720552694
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_173"
+  - first:
+      213: -6485191169773631095
+    second: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_174"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_0"
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 9
+        width: 1027
+        height: 569
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8248d594ec1d6ff0800000000000000
+      internalID: -41345053484367222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_33"
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 420
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a994cc49b0e31b450800000000000000
+      internalID: 6102727189525711258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_34"
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 419
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cffbeaec5f465170800000000000000
+      internalID: 8166802234779893698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_35"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 413
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10150e41c3ecff0d0800000000000000
+      internalID: -3386761637315718911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_36"
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 419
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8390ae5c05136620800000000000000
+      internalID: 2766077739006989196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_37"
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 419
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07216cbc31842ef90800000000000000
+      internalID: -6925894027082067344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_38"
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 420
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e43146db700be550800000000000000
+      internalID: 6191042644626453730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_39"
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 419
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e456211aa466b90800000000000000
+      internalID: -7249024494547415426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_40"
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 420
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4cf6463388e4c90800000000000000
+      internalID: -7183654601299606278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_41"
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 439
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86311225f9470e3f0800000000000000
+      internalID: -873570100083354776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_42"
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 420
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66a2bcee3e87eaa0800000000000000
+      internalID: -6131775966731393429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_43"
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 413
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa7eb2893b748fc0800000000000000
+      internalID: -3493531923995788552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_44"
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 439
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dd3fd2d1906fcd0800000000000000
+      internalID: -2524820520164926158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_45"
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 420
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448355e69fd850db0800000000000000
+      internalID: -4826295323220166588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_46"
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 420
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90c1a589653a6080800000000000000
+      internalID: -9193476961993637729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_47"
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 420
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2b2aeff33573540800000000000000
+      internalID: 4987546646656234207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_48"
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 419
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8d8bffa6b2a01c0800000000000000
+      internalID: -4536765936065521413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_49"
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 419
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb017250b55dca710800000000000000
+      internalID: 1705972945771761852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_50"
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 419
+        width: 10
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e06fa3ca120d1f10800000000000000
+      internalID: 2241950503475831012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_51"
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 419
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb87a6442deb1b7a0800000000000000
+      internalID: -6363094988197562177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_52"
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 420
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951ad99a9f8373360800000000000000
+      internalID: 7149245578417643865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_53"
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 420
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad691c705bb172940800000000000000
+      internalID: 5271212353193613018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_54"
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 419
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bbf213d2a6be9c0800000000000000
+      internalID: -3896904310227747994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_55"
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 420
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848d20a225f7964a0800000000000000
+      internalID: -6599603788065875896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_56"
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fcefc9dbdaa35f90800000000000000
+      internalID: -6966036337383183120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_57"
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 419
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7c0f28dd3ed1ad0800000000000000
+      internalID: -2729775258592557109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ff3f19f6a567a8a4d992122f05164a28
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_0": -41345053484367222
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_1": 2243879698356147880
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_10": -2670571588779069705
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_100": 6054934165786686443
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_101": 2334845323484022440
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_102": 6825323873345637087
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_103": 4686238334929639207
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_104": 6681641038141890560
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_105": -1630606064138587297
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_106": -3199471785164281409
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_107": 6229046694043449553
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_108": -6430522519383749657
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_109": 1319658608501255110
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_11": 1574732562204667131
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_110": -1558584868913287386
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_111": 4326551101836182501
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_112": -9012089597608774703
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_113": -5266240626774588586
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_114": -5062951245828999720
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_115": -6523846031028885326
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_116": -6353635749494955417
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_117": 8275016166075743670
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_118": 2407771583794514668
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_119": 6384614192612928726
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_12": -2082369282381426423
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_120": 2039716628530420684
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_121": -6138388452986427789
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_122": 2584321903229989245
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_123": -8205283097374456479
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_124": -6351804679192477519
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_125": -301769173338791506
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_126": -2002217551726130721
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_127": -5458387049467491610
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_128": 2056209181097843629
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_129": -4340296329819663122
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_13": 1850029710065101158
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_130": 8324951205856448616
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_131": -6700738719811903266
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_132": 7199517472535965092
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_133": 4159520613207457401
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_134": -2486124494871956976
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_135": 5318264073419925180
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_136": -6803242311307808264
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_137": 2742562967808407282
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_138": 1695707200274858766
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_139": -2423645271190932409
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_14": -8990588610886269778
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_140": -3125993160210077398
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_141": -4538332688306519614
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_142": -1328889978377499474
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_143": -7555166529918066795
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_144": -1336116852919723293
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_145": 6124869085266190977
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_146": -2362377516911194646
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_147": -2878921506357887237
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_148": 6055051615600198667
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_149": 1651559773503773216
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_15": 6161799126082930299
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_150": 8104469294931958077
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_151": 5993111946270358537
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_152": 6625691557208678634
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_153": -1180755622273807543
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_154": 5828139491974114579
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_155": 3644948369146017276
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_156": 3085360948217862948
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_157": -2587634329680455586
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_158": -7412352383998767681
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_159": 5790405601524211010
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_16": 5642971680702446033
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_160": 4079767643291199642
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_161": -4258483680554299819
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_162": 1980022411503659809
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_163": -4398276631888519432
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_164": 5754575024151433326
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_165": -3536374513544850536
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_166": 687412680049280786
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_167": 4716134812601930339
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_168": -2974516461877842916
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_169": 4155856861910262145
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_17": -437503000977262823
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_170": 5651034511973554920
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_171": -7923887491832798246
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_172": -2543286459178956507
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_173": 3348385346720552694
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_174": -6485191169773631095
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_18": 8578320256225132723
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_19": 3835429716256460315
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_2": 7205035391911255364
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_20": -5648573696445263241
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_21": -3772738056381134355
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_22": -7281383470110690789
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_23": -6555346603357351480
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_24": -4132316027160350320
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_25": -6167124562563239722
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_26": -827199050448319159
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_27": 5258323020232804920
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_28": -8771102816731148302
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_29": 5002704694213042163
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_3": 4592055637288951351
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_30": 3407680838359623404
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_31": -2229079828083660650
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_32": 5955943085919913891
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_33": 6102727189525711258
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_34": 8166802234779893698
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_35": -3386761637315718911
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_36": 2766077739006989196
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_37": -6925894027082067344
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_38": 6191042644626453730
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_39": -7249024494547415426
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_4": 4187190864307279019
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_40": -7183654601299606278
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_41": -873570100083354776
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_42": -6131775966731393429
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_43": -3493531923995788552
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_44": -2524820520164926158
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_45": -4826295323220166588
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_46": -9193476961993637729
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_47": 4987546646656234207
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_48": -4536765936065521413
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_49": 1705972945771761852
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_5": -3530136432510196466
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_50": 2241950503475831012
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_51": -6363094988197562177
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_52": 7149245578417643865
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_53": 5271212353193613018
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_54": -3896904310227747994
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_55": -6599603788065875896
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_56": -6966036337383183120
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_57": -2729775258592557109
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_58": -6471896364556931450
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_59": 9202580550017654212
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_6": 1668203686803268734
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_60": 8470782760952628108
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_61": -1668451719781476650
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_62": -4354462835673353015
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_63": -6341433576336509934
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_64": 5156177465446312935
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_65": -1166744365809142429
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_66": 1199752208319165809
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_67": 8431763831974834030
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_68": -8844174703556289048
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_69": -5758222471346144590
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_7": 620487088575652864
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_70": -1189169366674375318
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_71": 2099938338958476346
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_72": -4085321661532467078
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_73": 5095472608141778781
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_74": -3306563628236377654
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_75": -8163587253151755740
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_76": -7947195571930093126
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_77": 8723465059343811791
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_78": -6633745947370672025
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_79": -4310091609821348483
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_8": -5791011710431011596
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_80": -5978523292299203440
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_81": 952685640197723925
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_82": 568088251719814153
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_83": -2321731909377178435
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_84": -7684203118373093234
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_85": 1314040487253656278
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_86": -3072850155482097057
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_87": -1804945476846887809
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_88": -8495043328088284423
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_89": 6946119574853959327
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_9": 8830457878605160469
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_90": -2922394163273348049
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_91": 5199618335710089244
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_92": -6407330864340257279
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_93": 5507477179144786987
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_94": 309824251313088755
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_95": -1454528777033217922
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_96": 4739844891142852116
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_97": -4976514636375321923
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_98": 4515943169656893363
+      "Ahmet_S\xF6ylemezo\u011Flu_StoryboardV2 (11)_99": 3902623317025266228
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

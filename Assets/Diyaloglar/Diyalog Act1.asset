@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9a6b126d10d7c14d8259f1c22f9dc49, type: 3}
+  m_Name: Diyalog Act1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  sentences:
+  - "Bu s\u0131n\u0131fta \u015Fimdi yapay ve do\u011Fal ses kaynaklar\u0131 dersini
+    yapaca\u011F\u0131m ama \xF6rnek verirken kullanaca\u011F\u0131m kartlar kar\u0131\u015F\u0131k
+    halde onlar\u0131 d\xFCzenlememe yard\u0131m eder misin ?"
+  - "Kartlar\u0131 teker teker makineye g\xF6t\xFCr ard\u0131ndan yandaki ekranda
+    \xE7\u0131kan yaz\u0131ya g\xF6re onlar\u0131 sa\u011Fdaki \xE7antalara s\xFCr\xFCkle.
+    Tak\u0131ld\u0131\u011F\u0131n bir yer \nolursa          tu\u015Funa basabilirsin. "
+  - "Makine bozuldu\u011Fu i\xE7in art\u0131k kartlar\u0131 direk \xE7antalara senin
+    s\xFCr\xFCklemen gerekiyor. "
